@@ -50,5 +50,37 @@
       "proposed_action": "delete after final confirmation"
     }
   ],
-  "unclassified_repositories": []
+  "unclassified_repositories": [],
+  "native_project_links": {
+    "verified": [
+      "socialzeal-license-platform",
+      "wp-connector-logicom",
+      "socialzeal-ecommerce-tools",
+      "talos-insurance-crm",
+      "estiasis-platform",
+      "estiasis-development",
+      "legacy-estiasis-early",
+      "legacy-estiasis-v16"
+    ],
+    "failed": [
+      {
+        "repository": "wp-connector-oktabit",
+        "error": "GitHub Link a project returned 500",
+        "fallback": "Repository draft card, direct source link, Project README and project-socialzeal topic"
+      }
+    ]
+  },
+  "default_branch_changes_applied": false,
+  "approval_review_blocks": [
+    {
+      "action": "Set estiasis-development default branch to develop",
+      "reason": "Specific authorization required due to clone/PR/workflow impact",
+      "applied": false
+    },
+    {
+      "action": "Archive empty socialzeal-plugin-sdk",
+      "reason": "Specific final authorization required for read-only/workflow change",
+      "applied": false
+    }
+  ]
 }
