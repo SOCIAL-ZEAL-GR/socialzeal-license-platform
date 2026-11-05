@@ -1,0 +1,1 @@
+# socialzeal-license-platform
