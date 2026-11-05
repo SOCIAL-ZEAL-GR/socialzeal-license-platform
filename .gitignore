@@ -1,0 +1,6 @@
+.env
+.env.*
+private/
+*.key
+*private*.pem
+licenses/

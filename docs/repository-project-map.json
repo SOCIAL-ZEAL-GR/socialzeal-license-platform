@@ -1,0 +1,54 @@
+{
+  "organization": "SOCIAL-ZEAL-GR",
+  "date": "2026-11-05",
+  "projects": [
+    {
+      "number": 1,
+      "name": "SOCIAL ZEAL · Licensing & Plugins",
+      "url": "https://github.com/orgs/SOCIAL-ZEAL-GR/projects/1",
+      "repositories": [
+        "socialzeal-license-platform",
+        "wp-connector-oktabit",
+        "wp-connector-logicom",
+        "socialzeal-ecommerce-tools"
+      ]
+    },
+    {
+      "number": 2,
+      "name": "TALOS",
+      "url": "https://github.com/orgs/SOCIAL-ZEAL-GR/projects/2",
+      "repositories": [
+        "talos-insurance-crm"
+      ]
+    },
+    {
+      "number": 3,
+      "name": "ESTIASIS",
+      "url": "https://github.com/orgs/SOCIAL-ZEAL-GR/projects/3",
+      "repositories": [
+        "estiasis-platform",
+        "estiasis-development",
+        "legacy-estiasis-early",
+        "legacy-estiasis-v16"
+      ]
+    }
+  ],
+  "outside_projects_pending_cleanup": [
+    {
+      "repository": "socialzeal-plugin-sdk",
+      "reason": "README title only; planning consolidated into License Platform",
+      "proposed_action": "delete after final confirmation"
+    },
+    {
+      "repository": "socialzeal-plugin-template",
+      "reason": "README title only; planning consolidated into License Platform",
+      "proposed_action": "delete after final confirmation"
+    },
+    {
+      "repository": "legacy-estiasis-placeholder",
+      "reason": "README and Git attributes only; no application source",
+      "proposed_action": "delete after final confirmation"
+    }
+  ],
+  "unclassified_repositories": []
+}

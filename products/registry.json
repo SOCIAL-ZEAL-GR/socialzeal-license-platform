@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "front_end": "social-zeal.gr",
+  "licensing_model": "one-central-platform-for-all-commercial-plugins",
+  "api_base_url": null,
+  "implementation_status": "planning; central API and shared SDK not implemented",
+  "products": [
+    {
+      "product_id": "sz-oktabit-xml",
+      "name": "Oktabit XML Connector",
+      "repository": "SOCIAL-ZEAL-GR/wp-connector-oktabit",
+      "version": "1.4.1",
+      "source_path": "src/sz-oktabit-xml",
+      "current_licensing": "existing signed domain-bound license",
+      "central_sdk_integration": "pending"
+    },
+    {
+      "product_id": "sz-logicom-bridge",
+      "name": "Logicom XML Bridge",
+      "repository": "SOCIAL-ZEAL-GR/wp-connector-logicom",
+      "version": "0.1.0-preview.1",
+      "source_path": "plugin/sz-logicom-bridge",
+      "current_licensing": "existing signed domain-bound license",
+      "central_sdk_integration": "pending"
+    }
+  ]
+}
